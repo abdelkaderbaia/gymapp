@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gym.controller.MainController">
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-padding:10;">
+            <Label text="Gym Manager" style="-fx-font-size:18px; -fx-font-weight:bold;" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Button text="Simulate RFID Scan" onAction="#onSimulateRfid" />
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="10" style="-fx-padding:10;">
+            <Label text="نتيجة المسح:" />
+            <TextArea fx:id="txtLog" prefRowCount="8" wrapText="true" />
+            <HBox spacing="10">
+                <Label text="RFID to simulate:" />
+                <TextField fx:id="rfidField" />
+            </HBox>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" style="-fx-padding:10;">
+            <Label text="Status: Ready" fx:id="lblStatus" />
+        </HBox>
+    </bottom>
+</BorderPane>

@@ -1,0 +1,9 @@
+com\gym\model\Member.class
+com\gym\util\DbUtil.class
+com\gym\App.class
+com\gym\controller\MainController.class
+com\gym\util\RfidSimulator.class
+com\gym\model\Membership.class
+com\gym\dao\MemberDao.class
+com\gym\dao\MembershipDao.class
+com\gym\service\AccessService.class
